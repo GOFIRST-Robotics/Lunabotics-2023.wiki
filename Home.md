@@ -8,4 +8,4 @@ Chromebook Instructions:
 1) Power on the Chromebook and press Ctrl D to enter Developer Mode
 2) Sign in to the Chromebook
 3) Press Ctrl Alt T to open crosh and then type "shell" and hit enter
-4) Enter the command "sudo start xfce4 -n jammy" to enter Ubuntu Jammy!
+4) Enter the command "sudo startxfce4 -n jammy" to enter Ubuntu Jammy!
